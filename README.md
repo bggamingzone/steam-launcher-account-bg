@@ -4,7 +4,7 @@
 
 Một ứng dụng tiện ích mạnh mẽ dành cho game thủ Windows, giúp quản lý và chuyển đổi tài khoản game nhanh chóng, an toàn và hiệu quả.
 
-[Tải về từ GitHub](https://github.com/your-username/your-repo-name/releases)
+[Tải về từ GitHub](https://github.com/bggamingzone/steam-launcher-account-bg/releases)
 
 ---
 
